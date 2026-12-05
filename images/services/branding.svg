@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b0317"/><stop offset="100%" stop-color="#3a0f44"/></linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffd166"/><stop offset="50%" stop-color="#ff2a85"/><stop offset="100%" stop-color="#7b2cbf"/></linearGradient>
+    <filter id="bgl"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bbg)"/>
+  <circle cx="600" cy="430" r="240" fill="url(#chrome)" opacity="0.22" filter="url(#bgl)"/>
+  <polygon points="600,130 850,450 600,770 350,450" fill="#130724" stroke="url(#chrome)" stroke-width="5" filter="url(#bgl)"/>
+  <polygon points="600,220 770,450 600,680 430,450" fill="none" stroke="#ffb703" stroke-width="2.5"/>
+  <circle cx="600" cy="450" r="65" fill="url(#chrome)" opacity="0.9"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bl3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#080210"/><stop offset="65%" stop-color="#3a0d47"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <filter id="bl3g"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bl3)"/>
+  <circle cx="600" cy="360" r="190" fill="#ffb703" opacity="0.82" filter="url(#bl3g)"/>
+  <g fill="#080210">
+    <rect x="350" y="340" width="500" height="14"/>
+    <rect x="350" y="375" width="500" height="18"/>
+    <rect x="350" y="415" width="500" height="22"/>
+    <rect x="350" y="460" width="500" height="26"/>
+  </g>
+  <!-- Miami Skyline Silhouette -->
+  <path d="M0 580 H180 V430 H250 V580 H310 V360 H390 V580 H450 V450 H520 V580 H600 V310 H690 V580 H760 V410 H830 V580 H920 V380 H1000 V580 H1200 V750 H0 Z" fill="#07020e"/>
+  <path d="M0 580 H1200" stroke="#ff2a85" stroke-width="3" filter="url(#bl3g)"/>
+</svg>

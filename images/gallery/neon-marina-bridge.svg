@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a0ca3"/><stop offset="50%" stop-color="#f72585"/><stop offset="100%" stop-color="#ff9e00"/>
+    </linearGradient>
+    <filter id="glow8"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="640" fill="url(#sky8)"/>
+  <rect y="640" width="1600" height="360" fill="#170630"/>
+  <!-- Suspension Bridge Towers & Neon Cables -->
+  <rect x="430" y="200" width="38" height="470" fill="#120426" stroke="#00f5d4" stroke-width="3"/>
+  <rect x="1132" y="200" width="38" height="470" fill="#120426" stroke="#00f5d4" stroke-width="3"/>
+  <path d="M0 570 Q220 430 449 215 Q800 500 1151 215 Q1380 430 1600 570" fill="none" stroke="#ff2a85" stroke-width="6" filter="url(#glow8)"/>
+  <line x1="0" y1="590" x2="1600" y2="590" stroke="#ffd166" stroke-width="10" filter="url(#glow8)"/>
+  <!-- Water Reflections -->
+  <ellipse cx="449" cy="790" rx="50" ry="120" fill="#00f5d4" opacity="0.38" filter="url(#glow8)"/>
+  <ellipse cx="1151" cy="790" rx="50" ry="120" fill="#ff2a85" opacity="0.42" filter="url(#glow8)"/>
+</svg>

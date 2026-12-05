@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en" data-root-prefix="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VICEVALE Studio — Cinematic Web, UI/UX &amp; Neon Brand Craft</title>
+  <meta name="description" content="ViceVale Studio is a Miami-born creative digital agency crafting cinematic websites, UI/UX systems, SEO growth engines, and high-voltage brand identities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Header -->
+  <header class="site-header-wrap">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-bar-left">
+          <a href="index.html" class="top-brand-mini" aria-label="ViceVale Studio Home">
+            <img src="assets/logo.svg" alt="ViceVale Logo" />
+          </a>
+          <span class="top-status-dot" aria-hidden="true"></span>
+          <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted);">MIAMI STUDIO // ACCEPTING Q1–Q2 COMMISSIONS</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="tel:+13058942026" class="top-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+1 (305) 894-2026</span>
+          </a>
+          <a href="mailto:hello@vicevale.studio" class="top-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>hello@vicevale.studio</span>
+          </a>
+          <div class="top-socials" aria-label="Social media">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-chip" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-chip" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-chip" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Main Navbar -->
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo">
+          <img src="assets/logo.svg" alt="ViceVale Digital Studio" />
+        </a>
+
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="services.html" class="nav-link">
+              <span>Services</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </a>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="services.html" class="dropdown-link" role="menuitem"><span>All Services Overview</span><span class="dropdown-tag">00</span></a>
+              <a href="services/web-development.html" class="dropdown-link" role="menuitem"><span>Web Development</span><span class="dropdown-tag">01</span></a>
+              <a href="services/ui-ux-design.html" class="dropdown-link" role="menuitem"><span>UI/UX Design</span><span class="dropdown-tag">02</span></a>
+              <a href="services/digital-marketing.html" class="dropdown-link" role="menuitem"><span>Digital Marketing</span><span class="dropdown-tag">03</span></a>
+              <a href="services/seo-services.html" class="dropdown-link" role="menuitem"><span>SEO Services</span><span class="dropdown-tag">04</span></a>
+              <a href="services/branding.html" class="dropdown-link" role="menuitem"><span>Branding &amp; Identity</span><span class="dropdown-tag">05</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-primary btn-sm">
+            <span>Let's Talk</span>
+            <span class="btn-icon">&rarr;</span>
+          </a>
+          <button type="button" class="hamburger" id="mobileHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation menu">&times;</button>
+    <a href="index.html" class="mobile-nav-link active">Home</a>
+    <a href="about.html" class="mobile-nav-link">About</a>
+    <button type="button" class="mobile-nav-link" data-mobile-dropdown="mobileServicesSub">
+      <span>Services</span>
+      <span>+</span>
+    </button>
+    <div class="mobile-sublinks" id="mobileServicesSub">
+      <a href="services.html">All Services Overview</a>
+      <a href="services/web-development.html">Web Development</a>
+      <a href="services/ui-ux-design.html">UI/UX Design</a>
+      <a href="services/digital-marketing.html">Digital Marketing</a>
+      <a href="services/seo-services.html">SEO Services</a>
+      <a href="services/branding.html">Branding &amp; Identity</a>
+    </div>
+    <a href="blog.html" class="mobile-nav-link">Blog</a>
+    <a href="contact.html" class="mobile-nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1rem;">Let's Talk &rarr;</a>
+  </div>
+
+  <!-- Fixed Floating Left Contact Toolbar -->
+  <div class="floating-toolbar" aria-label="Quick Contact Actions">
+    <a href="https://wa.me/13058942026?text=Hi%20ViceVale%20Studio,%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="float-btn" data-kind="whatsapp" aria-label="WhatsApp Chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span class="float-tooltip">WhatsApp Concierge</span>
+    </a>
+    <button type="button" class="float-btn" data-toggle-chatbot aria-label="Open Studio Chatbot">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+      <span class="float-tooltip">AI Studio Chat</span>
+    </button>
+    <a href="contact.html" class="float-btn" aria-label="Contact Page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      <span class="float-tooltip">Contact Studio</span>
+    </a>
+    <button type="button" class="float-btn neon-pulse-idle" data-open-popup aria-label="Talk to Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="float-tooltip">Talk to Us</span>
+    </button>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Cinematic Hero Section -->
+    <section class="hero">
+      <div class="hero-bg hero-bg-bright">
+        <img src="images/hero/hero-main.jpg" alt="Bright Vice City coastal highway sunset overlooking neon Miami skyline" data-parallax="0.18" />
+      </div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="hero-floating-word" aria-hidden="true">VICEVALE</div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge hero-stagger hero-stagger-1">
+            <span>25.7617° N // WYNWOOD, MIAMI</span>
+          </div>
+          <h1 class="display-title hero-title hero-stagger hero-stagger-2">
+            <span class="neon-pink-headline">VICE COAST</span> DIGITAL WORLDS THAT OWN THE NIGHT.
+          </h1>
+          <p class="lead hero-lead hero-stagger hero-stagger-3">
+            Led by Creative Director Mateo Vance, ViceVale Studio merges high-voltage Vice Coast aesthetics with razor-sharp frontend engineering, luxury UI/UX, and conversion-obsessed growth strategy.
+          </p>
+          <div class="hero-cta-group hero-stagger hero-stagger-4">
+            <a href="#portfolio" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <span class="btn-icon">&rarr;</span>
+            </a>
+            <a href="contact.html" class="btn btn-outline">
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics hero-stagger hero-stagger-5">
+            <div>
+              <div class="metric-value" data-counter="78" data-suffix="+">78+</div>
+              <div class="metric-label">Flagship Launches</div>
+            </div>
+            <div>
+              <div class="metric-value" data-counter="14" data-suffix="M+">$14M+</div>
+              <div class="metric-label">Client Revenue Driven</div>
+            </div>
+            <div>
+              <div class="metric-value" data-counter="99" data-suffix="%">99%</div>
+              <div class="metric-label">Lighthouse Speed Score</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Introduction (Overlapping Editorial Composition) -->
+    <section class="section" id="about-intro">
+      <div class="container editorial-split">
+        <div class="editorial-media-stack" data-reveal="left">
+          <div class="editorial-main-img marquee-card" data-marquee-dir="left">
+            <div class="marquee-image-wrap">
+              <img src="images/hero/hero-about.jpg" alt="ViceVale luxury twilight studio loft overlooking Miami skyline" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>MIAMI CREATIVE STUDIO</span><span>&#9733;</span>
+                  <span>ART DIRECTION &amp; CODE</span><span>&#9733;</span>
+                  <span>BUILT FOR BOLD FOUNDERS</span><span>&#9733;</span>
+                  <span>MIAMI CREATIVE STUDIO</span><span>&#9733;</span>
+                  <span>ART DIRECTION &amp; CODE</span><span>&#9733;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="editorial-float-card">
+            <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--sunset-gold); margin-bottom: 0.35rem;">FOUNDER'S NOTE</div>
+            <p style="font-size: 0.9rem; color: var(--text-primary); font-weight: 600;">
+              "Templates never built an icon. Every brand deserves a bespoke stage with unmistakable pulse."
+            </p>
+            <div style="margin-top: 0.55rem; font-size: 0.78rem; color: var(--neon-pink);">— Mateo Vance, Principal</div>
+          </div>
+        </div>
+
+        <div data-reveal="right">
+          <span class="eyebrow">01 / Studio Manifesto</span>
+          <h2 class="section-title" style="margin-bottom: 1.25rem;">
+            Where <span class="text-sunset">Editorial Luxury</span> Meets Precision Engineering.
+          </h2>
+          <p class="lead" style="margin-bottom: 1.25rem;">
+            Forget sterile corporate grids. We build atmospheric digital flagships that feel like stepping into an electric Miami dusk—visceral visuals backed by sub-second performance and measurable ROI.
+          </p>
+          <p style="color: var(--text-secondary); margin-bottom: 2rem;">
+            Whether you're launching a category-defining SaaS product, a luxury automotive showroom, or a hospitality icon, we handle the full arc from identity and product UX to technical SEO and launch campaigns.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+            <a href="about.html" class="btn btn-outline">Read Our Story &rarr;</a>
+            <a href="services.html" class="btn btn-primary">Explore Capabilities</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Services -->
+    <section class="section" id="featured-services">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">02 / Signature Disciplines</span>
+            <h2 class="section-title">Full-Spectrum <span class="text-gradient">Creative &amp; Growth</span> Firepower</h2>
+          </div>
+          <a href="services.html" class="btn btn-outline btn-sm">View All Services &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="glass-card service-card" data-variant="tilt" data-reveal data-delay="1">
+            <div class="service-card-media">
+              <img src="images/services/web-development.jpg" alt="Holographic neon web engineering interface" loading="lazy" />
+              <span class="service-card-index">01 / DEV</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="card-title">Web Development</h3>
+              <p>Handcrafted HTML5, motion-rich frontends, and rock-solid web platforms engineered for 99+ Core Web Vitals.</p>
+              <ul class="benefit-list">
+                <li>Zero-bloat custom architecture</li>
+                <li>Fluid 60fps micro-interactions</li>
+                <li>Hardened security &amp; edge speed</li>
+              </ul>
+              <div class="service-card-footer">
+                <a href="services/web-development.html" class="btn btn-outline btn-sm">Learn More &rarr;</a>
+                <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">3–6 WKS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card service-card" data-variant="glow-purple" data-reveal data-delay="2">
+            <div class="service-card-media">
+              <img src="images/services/ui-ux-design.svg" alt="Tactile glassmorphism UI UX design planes" loading="lazy" />
+              <span class="service-card-index">02 / UX</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="card-title">UI/UX Design</h3>
+              <p>Conversion-tuned product interfaces, interactive prototypes, and bespoke design systems built for human delight.</p>
+              <ul class="benefit-list">
+                <li>Research-backed user flows</li>
+                <li>Tokenized Figma design systems</li>
+                <li>Interactive motion specs</li>
+              </ul>
+              <div class="service-card-footer">
+                <a href="services/ui-ux-design.html" class="btn btn-outline btn-sm">Learn More &rarr;</a>
+                <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">2–5 WKS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card service-card" data-variant="sunset" data-reveal data-delay="3">
+            <div class="service-card-media">
+              <img src="images/services/digital-marketing.svg" alt="Neon pulse waves representing digital marketing growth" loading="lazy" />
+              <span class="service-card-index">03 / GROWTH</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="card-title">Digital Marketing</h3>
+              <p>High-octane paid social, creative campaign direction, and multi-channel funnels that turn attention into revenue.</p>
+              <ul class="benefit-list">
+                <li>Creative ad hooks &amp; landing pages</li>
+                <li>Full-funnel attribution tracking</li>
+                <li>ROAS-focused weekly sprints</li>
+              </ul>
+              <div class="service-card-footer">
+                <a href="services/digital-marketing.html" class="btn btn-outline btn-sm">Learn More &rarr;</a>
+                <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">ONGOING</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card service-card" data-variant="cyan" data-reveal data-delay="1">
+            <div class="service-card-media">
+              <img src="images/services/seo-services.svg" alt="Architectural prism refracting neon SEO spectrum rays" loading="lazy" />
+              <span class="service-card-index">04 / SEO</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="card-title">SEO Services</h3>
+              <p>Technical schema architecture, intent-led content clusters, and authority link velocity that dominate page one.</p>
+              <ul class="benefit-list">
+                <li>Deep crawl &amp; Core Web Vitals audit</li>
+                <li>Semantic topic authority maps</li>
+                <li>High-intent commercial rankings</li>
+              </ul>
+              <div class="service-card-footer">
+                <a href="services/seo-services.html" class="btn btn-outline btn-sm">Learn More &rarr;</a>
+                <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">90-DAY SPRINT</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card service-card" data-variant="gold" data-reveal data-delay="2">
+            <div class="service-card-media">
+              <img src="images/services/branding.svg" alt="Sculptural chrome and neon Art Deco brand monolith" loading="lazy" />
+              <span class="service-card-index">05 / BRAND</span>
+            </div>
+            <div class="service-card-body">
+              <h3 class="card-title">Branding &amp; Identity</h3>
+              <p>Unforgettable visual worlds, custom wordmarks, typography hierarchies, and art direction that command premium pricing.</p>
+              <ul class="benefit-list">
+                <li>Distinctive logo &amp; icon suites</li>
+                <li>Editorial typography &amp; color DNA</li>
+                <li>Comprehensive brand guidelines</li>
+              </ul>
+              <div class="service-card-footer">
+                <a href="services/branding.html" class="btn btn-outline btn-sm">Learn More &rarr;</a>
+                <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">3–4 WKS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card" style="display: flex; flex-direction: column; justify-content: center; background: linear-gradient(155deg, rgba(255,42,133,0.16), rgba(18,9,34,0.92)); border-color: var(--border-neon);" data-reveal data-delay="3">
+            <span class="eyebrow">Custom Retainer</span>
+            <h3 class="card-title" style="margin-bottom: 0.85rem;">Need a Dedicated Creative Pod?</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Combine UI/UX, Web Engineering, and Growth into a single high-velocity monthly partner squad.</p>
+            <button type="button" class="btn btn-primary" data-open-popup>Book Discovery Call &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Selected Projects / Portfolio with Alternating Marquee Hover Strips -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">03 / Selected Works</span>
+            <h2 class="section-title">Flagship Launches <span class="text-sunset">Built For Impact</span></h2>
+          </div>
+          <p style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.82rem;">HOVER ANY CASE STUDY FOR LIVE MARQUEE</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1: Marquee Left -->
+          <article class="portfolio-card span-7 marquee-card" data-marquee-dir="left" data-reveal>
+            <div class="marquee-image-wrap">
+              <img src="images/portfolio/project-1.jpg" alt="Korsakov Apex Hypercar Digital Showroom" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>KORSAKOV APEX // 3D CONFIGURATOR</span><span>&bull;</span>
+                  <span>+240% RESERVATIONS</span><span>&bull;</span>
+                  <span>WEBGL &amp; UI/UX</span><span>&bull;</span>
+                  <span>KORSAKOV APEX // 3D CONFIGURATOR</span><span>&bull;</span>
+                  <span>+240% RESERVATIONS</span><span>&bull;</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <div class="portfolio-tags">
+                  <span class="tag-pill">Web Development</span>
+                  <span class="tag-pill">Art Direction</span>
+                </div>
+                <h3 class="card-title">Korsakov Apex — Midnight Showroom</h3>
+              </div>
+              <a href="services/web-development.html" class="btn btn-outline btn-sm">Case Details &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 2: Marquee Right -->
+          <article class="portfolio-card span-5 marquee-card" data-marquee-dir="right" data-reveal data-delay="1">
+            <div class="marquee-image-wrap">
+              <img src="images/portfolio/project-2.svg" alt="Solstice Bay Music Festival Experience" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>SOLSTICE BAY FESTIVAL</span><span>&bull;</span>
+                  <span>45K TICKETS SOLD IN 18H</span><span>&bull;</span>
+                  <span>CAMPAIGN &amp; BRAND</span><span>&bull;</span>
+                  <span>SOLSTICE BAY FESTIVAL</span><span>&bull;</span>
+                  <span>45K TICKETS SOLD IN 18H</span><span>&bull;</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <div class="portfolio-tags">
+                  <span class="tag-pill">Branding</span>
+                  <span class="tag-pill">Digital Marketing</span>
+                </div>
+                <h3 class="card-title">Solstice Bay — Waterfront Stage</h3>
+              </div>
+              <a href="services/digital-marketing.html" class="btn btn-outline btn-sm">Case Details &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3: Marquee Right -->
+          <article class="portfolio-card span-5 marquee-card" data-marquee-dir="right" data-reveal>
+            <div class="marquee-image-wrap">
+              <img src="images/portfolio/project-3.svg" alt="Aurelia Vault Fintech Interface" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>AURELIA VAULT FINTECH</span><span>&bull;</span>
+                  <span>$180M ASSETS TRACKED</span><span>&bull;</span>
+                  <span>DESIGN SYSTEM &amp; UX</span><span>&bull;</span>
+                  <span>AURELIA VAULT FINTECH</span><span>&bull;</span>
+                  <span>$180M ASSETS TRACKED</span><span>&bull;</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <div class="portfolio-tags">
+                  <span class="tag-pill">UI/UX Design</span>
+                  <span class="tag-pill">Design System</span>
+                </div>
+                <h3 class="card-title">Aurelia Vault — Private Treasury UI</h3>
+              </div>
+              <a href="services/ui-ux-design.html" class="btn btn-outline btn-sm">Case Details &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 4: Marquee Left -->
+          <article class="portfolio-card span-7 marquee-card" data-marquee-dir="left" data-reveal data-delay="1">
+            <div class="marquee-image-wrap">
+              <img src="images/portfolio/project-4.svg" alt="Casa Palma Ocean Drive Luxury Hotel" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>CASA PALMA OCEAN DRIVE</span><span>&bull;</span>
+                  <span>#1 ORGANIC MIAMI BOUTIQUE</span><span>&bull;</span>
+                  <span>SEO &amp; BOOKING ENGINE</span><span>&bull;</span>
+                  <span>CASA PALMA OCEAN DRIVE</span><span>&bull;</span>
+                  <span>#1 ORGANIC MIAMI BOUTIQUE</span><span>&bull;</span>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-info">
+              <div>
+                <div class="portfolio-tags">
+                  <span class="tag-pill">SEO Services</span>
+                  <span class="tag-pill">Web Platform</span>
+                </div>
+                <h3 class="card-title">Casa Palma — Ocean Drive Editorial</h3>
+              </div>
+              <a href="services/seo-services.html" class="btn btn-outline btn-sm">Case Details &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. Dedicated GTA VI Visual Gallery Section -->
+    <section class="section" id="vice-gallery">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">04 / Vice City Atmosphere</span>
+            <h2 class="section-title">Leonida <span class="neon-pink-headline">Visual</span> Showcase</h2>
+            <p class="lead">Click any frame below to launch our full-screen 22-image cinematic slider with keyboard &amp; swipe navigation.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-slider-trigger data-slider-src="images/gallery/vice-beach-sunset.svg">
+            <span>Open Cinematic Slider</span>
+            <span class="btn-icon">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="vice-gallery-grid">
+          <!-- Large Featured Card -->
+          <article class="gallery-card gallery-card-featured marquee-card float-ambient" data-marquee-dir="left" data-slider-src="images/gallery/vice-beach-sunset.svg" data-reveal>
+            <span class="gallery-badge">TROPICAL BEACH</span>
+            <span class="gallery-expand-pill">EXPAND SLIDER &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/vice-beach-sunset.svg" alt="Bright Vice City tropical beach with turquoise surf and coral sunset" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>VICE BEACH CORAL TIDE</span><span>&#9733;</span><span>TURQUOISE SURF &amp; PALMS</span><span>&#9733;</span><span>CLICK TO EXPAND</span><span>&#9733;</span>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Vice Beach Coral Tide</h3>
+              <p>Turquoise waves and leaning palm silhouettes beneath a luminous Miami sunset.</p>
+            </div>
+          </article>
+
+          <!-- Tall Feature Card -->
+          <article class="gallery-card gallery-card-tall marquee-card float-ambient-delay" data-marquee-dir="right" data-slider-src="images/gallery/leonida-duo-noir.svg" data-reveal data-delay="1">
+            <span class="gallery-badge">CHARACTER ART</span>
+            <span class="gallery-expand-pill">EXPAND SLIDER &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/leonida-duo-noir.svg" alt="Cinematic twin silhouettes under pink and sunset orange sky" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>LEONIDA SUNSET DUO</span><span>&#9733;</span><span>NEON RIM SILHOUETTES</span><span>&#9733;</span><span>CLICK TO EXPAND</span><span>&#9733;</span>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Leonida Sunset Silhouettes</h3>
+              <p>Twin outlaw figures framed by glowing magenta &amp; cyan rim light at dusk.</p>
+            </div>
+          </article>
+
+          <!-- Wide Card 1 -->
+          <article class="gallery-card gallery-card-wide marquee-card" data-marquee-dir="right" data-slider-src="images/gallery/ocean-drive-palms.svg" data-reveal>
+            <span class="gallery-badge">NEON STREETS</span>
+            <span class="gallery-expand-pill">EXPAND SLIDER &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/ocean-drive-palms.svg" alt="Vibrant pink and cyan Ocean Drive Art Deco hotels with classic cruiser" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>OCEAN DRIVE ART DECO</span><span>&#9733;</span><span>PINK &amp; CYAN NIGHTS</span><span>&#9733;</span><span>OCEAN DRIVE ART DECO</span>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Ocean Drive Art Deco Row</h3>
+              <p>Electric cyan facades, palm avenues, and a classic pink boulevard cruiser.</p>
+            </div>
+          </article>
+
+          <!-- Wide Card 2 -->
+          <article class="gallery-card gallery-card-wide marquee-card" data-marquee-dir="left" data-slider-src="images/gallery/turbo-coupe-dusk.svg" data-reveal data-delay="1">
+            <span class="gallery-badge">SPORTS CARS</span>
+            <span class="gallery-expand-pill">EXPAND SLIDER &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/turbo-coupe-dusk.svg" alt="Sports coupe speeding down neon highway toward golden sunset" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>TURBO COUPE SUNSET RUN</span><span>&#9733;</span><span>FULL THROTTLE DUSK</span><span>&#9733;</span><span>TURBO COUPE SUNSET RUN</span>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Turbo Coupe Sunset Run</h3>
+              <p>High-octane twilight cruise along a neon-lit coastal causeway.</p>
+            </div>
+          </article>
+
+          <!-- 3 Smaller Cards Row -->
+          <article class="gallery-card gallery-card-sm marquee-card float-ambient" data-marquee-dir="left" data-slider-src="images/gallery/miami-glass-towers.svg" data-reveal>
+            <span class="gallery-badge">MODERN SKYLINE</span>
+            <span class="gallery-expand-pill">EXPAND &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/miami-glass-towers.svg" alt="Pink and purple glass skyscrapers reflecting over Miami bay" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true"><div class="marquee-track"><span>BAYFRONT MONOLITHS</span><span>&bull;</span><span>PINK &amp; PURPLE</span><span>&bull;</span><span>BAYFRONT MONOLITHS</span></div></div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Bayfront Glass Monoliths</h3>
+              <p>Downtown towers glowing in violet twilight.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-sm marquee-card float-ambient-delay" data-marquee-dir="right" data-slider-src="images/gallery/biscayne-speedboat.svg" data-reveal data-delay="1">
+            <span class="gallery-badge">OCEAN WAVE</span>
+            <span class="gallery-expand-pill">EXPAND &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/biscayne-speedboat.svg" alt="Offshore speedboat racing across pink sunset ocean" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true"><div class="marquee-track"><span>BISCAYNE PURSUIT</span><span>&bull;</span><span>SUNSET SWELLS</span><span>&bull;</span><span>BISCAYNE PURSUIT</span></div></div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Biscayne Offshore Pursuit</h3>
+              <p>White-wake powerboat slicing turquoise waves.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-sm marquee-card float-ambient" data-marquee-dir="left" data-slider-src="images/gallery/starlight-rooftop-pool.svg" data-reveal data-delay="2">
+            <span class="gallery-badge">NIGHTLIFE</span>
+            <span class="gallery-expand-pill">EXPAND &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/starlight-rooftop-pool.svg" alt="Rooftop infinity pool lit with neon lasers at night" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true"><div class="marquee-track"><span>STARLIGHT ROOFTOP</span><span>&bull;</span><span>MIAMI AFTER DARK</span><span>&bull;</span><span>STARLIGHT ROOFTOP</span></div></div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Starlight Infinity Deck</h3>
+              <p>Laser-lit poolside lounge high above the strip.</p>
+            </div>
+          </article>
+
+          <!-- Final Asymmetric Row -->
+          <article class="gallery-card gallery-card-sm-wide marquee-card" data-marquee-dir="right" data-slider-src="images/gallery/neon-marina-bridge.svg" data-reveal>
+            <span class="gallery-badge">COASTAL BRIDGE</span>
+            <span class="gallery-expand-pill">EXPAND SLIDER &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/gallery/neon-marina-bridge.svg" alt="Glowing magenta suspension bridge spanning tropical bay" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true"><div class="marquee-track"><span>NEON MARINA BRIDGE</span><span>&#9733;</span><span>HARBOR REFLECTIONS</span><span>&#9733;</span><span>NEON MARINA BRIDGE</span></div></div>
+            </div>
+            <div class="gallery-caption">
+              <h3>Neon Marina Suspension Bridge</h3>
+              <p>Magenta suspension cables mirroring across calm harbor waters.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-sm marquee-card" data-marquee-dir="left" data-slider-src="images/hero/hero-blog.jpg" data-reveal data-delay="1">
+            <span class="gallery-badge">STREET NIGHTS</span>
+            <span class="gallery-expand-pill">EXPAND &#8599;</span>
+            <div class="marquee-image-wrap">
+              <img src="images/hero/hero-blog.jpg" alt="Rain-slicked Miami Beach neon boulevard at night" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true"><div class="marquee-track"><span>RAIN-SLICKED BOULEVARD</span><span>&bull;</span><span>NEON NIGHTLIFE</span><span>&bull;</span><span>RAIN-SLICKED BOULEVARD</span></div></div>
+            </div>
+            <div class="gallery-caption">
+              <h3>After-Rain Strip</h3>
+              <p>Mirror reflections along Art Deco blocks.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Why Choose Me -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">04 / The ViceVale Edge</span>
+            <h2 class="section-title">Why Bold Brands <span class="text-gradient">Choose Us</span></h2>
+          </div>
+        </div>
+        <div class="grid-4">
+          <div class="glass-card" data-reveal data-delay="1">
+            <div style="font-family: var(--font-mono); color: var(--neon-pink); margin-bottom: 0.75rem;">01 // CRAFT</div>
+            <h3 class="card-title" style="margin-bottom: 0.6rem;">Zero Generic Templates</h3>
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">Every pixel, interaction, and layout grid is authored from scratch around your brand's personality.</p>
+          </div>
+          <div class="glass-card" data-reveal data-delay="2">
+            <div style="font-family: var(--font-mono); color: var(--sunset-orange); margin-bottom: 0.75rem;">02 // SPEED</div>
+            <h3 class="card-title" style="margin-bottom: 0.6rem;">Sub-Second Performance</h3>
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">Cinematic atmosphere without heavy framework bloat—engineered for instant paint and 99+ Lighthouse metrics.</p>
+          </div>
+          <div class="glass-card" data-reveal data-delay="3">
+            <div style="font-family: var(--font-mono); color: var(--vice-cyan); margin-bottom: 0.75rem;">03 // ROI</div>
+            <h3 class="card-title" style="margin-bottom: 0.6rem;">Conversion Architecture</h3>
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">Beauty means nothing without action. We engineer visual hierarchy to guide visitors cleanly toward enquiry.</p>
+          </div>
+          <div class="glass-card" data-reveal data-delay="4">
+            <div style="font-family: var(--font-mono); color: var(--sunset-gold); margin-bottom: 0.75rem;">04 // ACCESS</div>
+            <h3 class="card-title" style="margin-bottom: 0.6rem;">Senior-Only Execution</h3>
+            <p style="color: var(--text-secondary); font-size: 0.93rem;">You work directly with principal designers and engineers—never handed off to junior account layers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Creative Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">05 / Methodology</span>
+            <h2 class="section-title">Our Four-Stage <span class="text-sunset">Launch Sequence</span></h2>
+          </div>
+        </div>
+        <div class="grid-4">
+          <div class="process-step" data-reveal data-delay="1">
+            <div class="step-num">01</div>
+            <h3 class="card-title" style="margin-bottom: 0.55rem;">Recon &amp; Strategy</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem;">Audience teardown, competitive whitespace mapping, and positioning blueprint.</p>
+          </div>
+          <div class="process-step" data-reveal data-delay="2">
+            <div class="step-num">02</div>
+            <h3 class="card-title" style="margin-bottom: 0.55rem;">Art Direction &amp; UX</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem;">Moodworlds, interactive wireframes, typography systems, and signature motion prototypes.</p>
+          </div>
+          <div class="process-step" data-reveal data-delay="3">
+            <div class="step-num">03</div>
+            <h3 class="card-title" style="margin-bottom: 0.55rem;">Frontend Craft</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem;">Clean semantic HTML5, responsive CSS architecture, GPU-smooth JS, and technical SEO.</p>
+          </div>
+          <div class="process-step" data-reveal data-delay="4">
+            <div class="step-num">04</div>
+            <h3 class="card-title" style="margin-bottom: 0.55rem;">Launch &amp; Scale</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem;">Cross-device QA, conversion telemetry, paid media activation, and ongoing optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">06 / Client Voices</span>
+            <h2 class="section-title">Proven Across <span class="text-gradient">High-Stakes</span> Launches</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="glass-card testimonial-card" data-reveal data-delay="1">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p style="color: var(--text-secondary); margin-top: 0.5rem;">ViceVale transformed our automotive showroom into an unforgettable digital event. Our pre-order deposits doubled in the first three weeks post-launch.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">DK</div>
+              <div>
+                <div style="font-weight: 700;">Dmitri Korsakov</div>
+                <div style="font-size: 0.82rem; color: var(--text-muted);">Founder, Korsakov Apex</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card testimonial-card" data-reveal data-delay="2">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p style="color: var(--text-secondary); margin-top: 0.5rem;">Rarely do you find a team that nails editorial aesthetics AND technical SEO. Our organic bookings surged 190% within 90 days.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">ER</div>
+              <div>
+                <div style="font-weight: 700;">Elena Reyes</div>
+                <div style="font-size: 0.82rem; color: var(--text-muted);">VP Brand, Casa Palma Miami</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card testimonial-card" data-reveal data-delay="3">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p style="color: var(--text-secondary); margin-top: 0.5rem;">Their UI/UX overhaul made complex institutional treasury workflows feel effortless. Best agency investment we've made.</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div>
+                <div style="font-weight: 700;">Marcus Chen</div>
+                <div style="font-size: 0.82rem; color: var(--text-muted);">CPO, Aurelia Vault</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Latest Blogs -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">07 / Editorial Journal</span>
+            <h2 class="section-title">Dispatches From <span class="text-sunset">The Neon Coast</span></h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline btn-sm">All Articles &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="glass-card blog-card marquee-card" data-marquee-dir="left" data-reveal data-delay="1">
+            <div class="marquee-image-wrap">
+              <img src="images/blogs/blog-1.jpg" alt="Sunset coastal highway editorial" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>READ EDITORIAL</span><span>&bull;</span><span>ART DIRECTION</span><span>&bull;</span><span>READ EDITORIAL</span><span>&bull;</span><span>ART DIRECTION</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-card-body">
+              <div class="blog-meta">
+                <span class="blog-category">Design Direction</span>
+                <span>Nov 18, 2026</span>
+              </div>
+              <h3 class="card-title">Why Neo-Noir &amp; Warm Sunset Gradients Are Replacing Sterile Minimalism</h3>
+              <p>How cinematic lighting, atmosphere, and bold editorial contrast elevate brand recall in crowded SaaS and luxury markets.</p>
+              <div class="service-card-footer">
+                <a href="blog/blog-1.html" class="btn btn-outline btn-sm">Read More &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card blog-card marquee-card" data-marquee-dir="right" data-reveal data-delay="2">
+            <div class="marquee-image-wrap">
+              <img src="images/blogs/blog-2.svg" alt="Modernist dark studio design system" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>READ EDITORIAL</span><span>&bull;</span><span>ENGINEERING</span><span>&bull;</span><span>READ EDITORIAL</span><span>&bull;</span><span>ENGINEERING</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-card-body">
+              <div class="blog-meta">
+                <span class="blog-category">Frontend Craft</span>
+                <span>Nov 04, 2026</span>
+              </div>
+              <h3 class="card-title">60fps Motion Without Bloat: Vanilla JS Techniques For Luxury Sites</h3>
+              <p>A practical breakdown of IntersectionObserver reveals, GPU-accelerated cursors, and parallax without heavy bundles.</p>
+              <div class="service-card-footer">
+                <a href="blog/blog-2.html" class="btn btn-outline btn-sm">Read More &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card blog-card marquee-card" data-marquee-dir="left" data-reveal data-delay="3">
+            <div class="marquee-image-wrap">
+              <img src="images/blogs/blog-3.svg" alt="Miami skyline silhouette against sunset disc" loading="lazy" />
+              <div class="marquee-overlay" aria-hidden="true">
+                <div class="marquee-track">
+                  <span>READ EDITORIAL</span><span>&bull;</span><span>GROWTH &amp; SEO</span><span>&bull;</span><span>READ EDITORIAL</span><span>&bull;</span><span>GROWTH &amp; SEO</span>
+                </div>
+              </div>
+            </div>
+            <div class="service-card-body">
+              <div class="blog-meta">
+                <span class="blog-category">Growth &amp; SEO</span>
+                <span>Oct 22, 2026</span>
+              </div>
+              <h3 class="card-title">Semantic SEO In 2026: Structuring Flagship Sites To Win High-Intent Traffic</h3>
+              <p>How clean HTML5 architecture, entity clusters, and speed metrics compound organic authority month after month.</p>
+              <div class="service-card-footer">
+                <a href="blog/blog-3.html" class="btn btn-outline btn-sm">Read More &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ Section -->
+    <section class="section">
+      <div class="container" style="max-width: 920px;">
+        <div class="section-header" data-reveal>
+          <div class="section-header-copy">
+            <span class="eyebrow">08 / Frequently Asked</span>
+            <h2 class="section-title">Clear Answers Before <span class="text-gradient">We Roll</span></h2>
+          </div>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What makes ViceVale different from standard creative agencies?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We combine custom editorial art direction with clean, framework-free frontend engineering and measurable growth execution—meaning your site looks iconic AND loads instantaneously.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How long does a typical website or branding project take?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Brand identity sprints typically wrap in 3–4 weeks. Full custom websites and UI/UX systems launch within 4–8 weeks depending on scope and integrations.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Do you work with clients outside Miami?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes. While our loft is in Miami's Wynwood Arts District, over 70% of our partners are across New York, London, Dubai, Los Angeles, and Singapore.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can we bundle SEO and digital marketing after our site launches?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Absolutely. Many clients transition directly into our 90-day SEO &amp; Growth Retainer to scale organic rankings and paid acquisition on top of their new flagship site.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Final Contact CTA -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta-banner" data-reveal="zoom">
+          <div style="max-width: 640px;">
+            <span class="eyebrow">Ready For Takeoff</span>
+            <h2 class="section-title" style="margin-bottom: 0.75rem;">
+              Let's Build Something <span class="text-sunset">Unforgettable</span> Together.
+            </h2>
+            <p class="lead">Tell us your timeline and ambition. We'll bring the Vice Coast cinema, clean engineering, and growth velocity.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+            <a href="contact.html" class="btn btn-primary">Start Your Project &rarr;</a>
+            <button type="button" class="btn btn-outline" data-open-popup>Quick VIP Brief</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="nav-logo" style="margin-bottom: 1rem;">
+            <img src="assets/logo.svg" alt="ViceVale Studio" />
+          </a>
+          <p style="color: var(--text-secondary); font-size: 0.92rem; max-width: 320px; margin-bottom: 1.25rem;">
+            A Miami creative agency &amp; digital craft studio building cinematic web experiences, product UX, and high-growth brands.
+          </p>
+          <div style="display: flex; gap: 0.6rem;">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-chip" aria-label="Instagram">IG</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-chip" aria-label="LinkedIn">IN</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-chip" aria-label="Facebook">FB</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Studio</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Editorial Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Disciplines</h3>
+          <ul class="footer-links">
+            <li><a href="services/web-development.html">Web Development</a></li>
+            <li><a href="services/ui-ux-design.html">UI/UX Design</a></li>
+            <li><a href="services/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="services/seo-services.html">SEO Services</a></li>
+            <li><a href="services/branding.html">Branding &amp; Identity</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Miami Loft</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+13058942026">+1 (305) 894-2026</a></li>
+            <li><a href="mailto:hello@vicevale.studio">hello@vicevale.studio</a></li>
+            <li style="color: var(--text-muted); font-size: 0.9rem;">2450 NW 2nd Ave, Suite 402<br />Wynwood, Miami, FL 33127</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 VICEVALE Digital Studio. All rights reserved.</span>
+        <span>Handcrafted in Miami with HTML5, CSS3 &amp; Vanilla JS.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/cursor.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/popup.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</body>
+</html>

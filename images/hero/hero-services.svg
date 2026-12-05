@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07030e"/>
+      <stop offset="45%" stop-color="#1e0936"/>
+      <stop offset="80%" stop-color="#5a154d"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="archNeon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18082b"/>
+      <stop offset="100%" stop-color="#05020a"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="800" cy="480" r="220" fill="url(#archNeon)" opacity="0.24" filter="url(#glow)"/>
+  <rect y="560" width="1600" height="340" fill="url(#floor)"/>
+  <!-- Perspective Reflective Grid -->
+  <g stroke="#ff2a85" stroke-opacity="0.22" stroke-width="1.5">
+    <line x1="800" y1="560" x2="0" y2="900"/>
+    <line x1="800" y1="560" x2="320" y2="900"/>
+    <line x1="800" y1="560" x2="640" y2="900"/>
+    <line x1="800" y1="560" x2="960" y2="900"/>
+    <line x1="800" y1="560" x2="1280" y2="900"/>
+    <line x1="800" y1="560" x2="1600" y2="900"/>
+    <line x1="0" y1="620" x2="1600" y2="620"/>
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+    <line x1="0" y1="800" x2="1600" y2="800"/>
+  </g>
+  <!-- Art Deco Neon Arches -->
+  <g fill="none" filter="url(#glow)">
+    <path d="M460 560 V330 A340 340 0 0 1 1140 330 V560" stroke="url(#archNeon)" stroke-width="5"/>
+    <path d="M540 560 V350 A260 260 0 0 1 1060 350 V560" stroke="#00f5d4" stroke-opacity="0.65" stroke-width="2.5"/>
+    <path d="M620 560 V370 A180 180 0 0 1 980 370 V560" stroke="#ffb703" stroke-opacity="0.8" stroke-width="3"/>
+  </g>
+  <!-- Chrome Monoliths -->
+  <rect x="745" y="250" width="110" height="310" rx="8" fill="#0d0618" stroke="url(#archNeon)" stroke-width="2"/>
+  <rect x="765" y="275" width="70" height="260" rx="4" fill="#ff2a85" opacity="0.14"/>
+  <!-- Palm Silhouettes -->
+  <g fill="#06020c" opacity="0.92">
+    <path d="M120 900 Q150 560 190 260 Q140 280 70 340 Q130 250 185 245 Q110 210 35 230 Q125 190 195 225 Q180 140 130 85 Q195 135 215 220 Q285 170 355 195 Q275 205 220 240 Q290 255 340 315 Q265 270 210 260 Q180 570 155 900 Z"/>
+    <path d="M1480 900 Q1440 540 1390 280 Q1455 300 1525 355 Q1455 270 1395 262 Q1475 220 1550 245 Q1460 205 1385 240 Q1405 150 1460 100 Q1390 145 1368 238 Q1295 190 1225 220 Q1305 225 1362 258 Q1290 278 1245 335 Q1320 290 1372 280 Q1415 560 1445 900 Z"/>
+  </g>
+</svg>

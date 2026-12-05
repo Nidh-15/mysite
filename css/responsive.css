@@ -1,0 +1,235 @@
+/* ==========================================================================
+   VICEVALE STUDIO — Responsive Breakpoints (Desktop -> Small Mobile)
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops (<= 1120px) */
+@media (max-width: 1120px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-detail-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+
+  .editorial-split {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .editorial-media-stack {
+    max-width: 620px;
+  }
+}
+
+/* Tablets & Mobile Navigation Switch (<= 960px) */
+@media (max-width: 960px) {
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-card.span-7,
+  .portfolio-card.span-5,
+  .portfolio-card.span-6 {
+    grid-column: span 12;
+  }
+
+  .service-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .toc-sidebar {
+    position: relative;
+    top: 0;
+  }
+
+  /* Add left clearance on tablets so floating toolbar never covers text */
+  .hero-content,
+  .section > .container,
+  .section-tight > .container {
+    padding-left: clamp(4.25rem, 8vw, 5.25rem);
+  }
+}
+
+/* Mobile Devices (<= 768px) */
+@media (max-width: 768px) {
+  .top-bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+    padding-block: 0.55rem;
+  }
+
+  .top-bar-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  .top-socials {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Move floating contact toolbar into a sleek bottom-left dock on mobile so it never obscures content */
+  .hero-content,
+  .section > .container,
+  .section-tight > .container {
+    padding-left: var(--gutter);
+  }
+
+  .floating-toolbar {
+    top: auto;
+    bottom: 0.85rem;
+    left: 0.85rem;
+    transform: none;
+    flex-direction: row;
+    padding: 0.4rem 0.55rem;
+    gap: 0.45rem;
+  }
+
+  .float-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .float-tooltip {
+    display: none;
+  }
+
+  .vice-chatbot-panel {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 4.5rem;
+    width: auto;
+  }
+
+  body {
+    padding-bottom: 4.5rem;
+  }
+
+  .editorial-media-stack {
+    padding-right: 0;
+    padding-bottom: 0;
+  }
+
+  .editorial-float-card {
+    position: relative;
+    max-width: 100%;
+    margin-top: 1rem;
+  }
+
+  .hero-floating-word {
+    font-size: 5.5rem;
+    bottom: 2%;
+  }
+}
+
+/* Small Mobile Screens (<= 480px) */
+@media (max-width: 480px) {
+  :root {
+    --gutter: 1rem;
+  }
+
+  .nav-logo img {
+    height: 31px;
+  }
+
+  .top-contact-item span {
+    font-size: 0.76rem;
+  }
+
+  .hero {
+    min-height: 580px;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .cta-banner {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .vice-popup-modal {
+    padding: 1.35rem 1.1rem;
+  }
+
+  .portfolio-card-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* Gallery & Cinematic Slider Responsive Adjustments */
+@media (max-width: 960px) {
+  .gallery-card-featured,
+  .gallery-card-tall,
+  .gallery-card-wide,
+  .gallery-card-sm-wide {
+    grid-column: span 12;
+    grid-row: span 1;
+    min-height: 300px;
+  }
+
+  .gallery-card-sm {
+    grid-column: span 6;
+    min-height: 230px;
+  }
+
+  .vice-slider-stage {
+    max-height: 60vh;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-card-sm {
+    grid-column: span 12;
+    min-height: 220px;
+  }
+
+  .vice-slider-nav {
+    width: 42px;
+    height: 42px;
+    font-size: 1.25rem;
+  }
+
+  .vice-slider-prev { left: 0.45rem; }
+  .vice-slider-next { right: 0.45rem; }
+
+  .vice-slider-caption-bar {
+    padding: 1.5rem 1rem 0.9rem;
+  }
+
+  .vice-thumb-btn {
+    flex: 0 0 60px;
+    height: 40px;
+  }
+}

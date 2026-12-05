@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#07020e"/><stop offset="100%" stop-color="#1f0938"/></linearGradient>
+    <filter id="sgl"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sbg)"/>
+  <!-- Light Prism Refraction -->
+  <line x1="0" y1="490" x2="510" y2="420" stroke="#ffffff" stroke-width="7" filter="url(#sgl)"/>
+  <polygon points="600,190 830,610 370,610" fill="#170a2e" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  <g stroke-width="14" filter="url(#sgl)" opacity="0.88">
+    <line x1="690" y1="360" x2="1200" y2="230" stroke="#ffb703"/>
+    <line x1="710" y1="395" x2="1200" y2="335" stroke="#ff6b35"/>
+    <line x1="730" y1="430" x2="1200" y2="445" stroke="#ff2a85"/>
+    <line x1="750" y1="465" x2="1200" y2="565" stroke="#9d4edd"/>
+    <line x1="770" y1="500" x2="1200" y2="685" stroke="#00f5d4"/>
+  </g>
+</svg>

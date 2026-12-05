@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c096c"/>
+      <stop offset="48%" stop-color="#f72585"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <filter id="glow5"><feGaussianBlur stdDeviation="11" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="630" fill="url(#sky5)"/>
+  <circle cx="800" cy="470" r="210" fill="#ffea85" filter="url(#glow5)"/>
+  <rect y="630" width="1600" height="370" fill="#17062d"/>
+  <!-- Neon Synth Highway -->
+  <polygon points="800,630 160,1000 1440,1000" fill="#230b42" stroke="#00f5d4" stroke-width="5" filter="url(#glow5)"/>
+  <line x1="800" y1="630" x2="800" y2="1000" stroke="#ffd166" stroke-width="8" stroke-dasharray="32 24"/>
+  <!-- Sleek Sunset Sports Coupe -->
+  <g transform="translate(530 695)">
+    <path d="M55 85 L125 30 H405 L495 85 H540 V128 H15 V85 Z" fill="#140526" stroke="#ff2a85" stroke-width="5" filter="url(#glow5)"/>
+    <rect x="65" y="92" width="110" height="18" rx="6" fill="#ff2a85" filter="url(#glow5)"/>
+    <rect x="370" y="92" width="110" height="18" rx="6" fill="#ff2a85" filter="url(#glow5)"/>
+    <circle cx="135" cy="132" r="36" fill="#090212" stroke="#00f5d4" stroke-width="5"/>
+    <circle cx="415" cy="132" r="36" fill="#090212" stroke="#00f5d4" stroke-width="5"/>
+  </g>
+</svg>
