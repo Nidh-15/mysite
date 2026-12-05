@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#090313"/><stop offset="60%" stop-color="#280c44"/><stop offset="100%" stop-color="#ff2a85"/></linearGradient>
+    <filter id="bl2g"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bl2)"/>
+  <rect x="160" y="110" width="880" height="530" rx="24" fill="#100620" stroke="#9d4edd" stroke-width="2"/>
+  <circle cx="880" cy="240" r="95" fill="#ff2a85" opacity="0.45" filter="url(#bl2g)"/>
+  <rect x="220" y="185" width="380" height="240" rx="14" fill="#1c0d35" stroke="#ff6b35" stroke-width="2"/>
+  <line x1="255" y1="240" x2="540" y2="240" stroke="#ffb703" stroke-width="5" stroke-linecap="round"/>
+  <line x1="255" y1="285" x2="480" y2="285" stroke="#ffffff" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="255" y1="325" x2="515" y2="325" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+  <rect x="220" y="465" width="760" height="110" rx="14" fill="#180a2f" stroke="#00f5d4" stroke-opacity="0.45"/>
+</svg>

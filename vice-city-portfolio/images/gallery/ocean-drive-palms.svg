@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#480ca8"/>
+      <stop offset="48%" stop-color="#f72585"/>
+      <stop offset="100%" stop-color="#ff9e00"/>
+    </linearGradient>
+    <linearGradient id="street2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b0f4e"/>
+      <stop offset="100%" stop-color="#110524"/>
+    </linearGradient>
+    <filter id="glow2"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky2)"/>
+  <!-- Bright Art Deco Hotel Row -->
+  <rect x="70" y="210" width="380" height="470" rx="14" fill="#2d1254" stroke="#00f5d4" stroke-width="4"/>
+  <rect x="210" y="130" width="100" height="550" fill="#3a166b" stroke="#ff4ecd" stroke-width="4" filter="url(#glow2)"/>
+  <rect x="490" y="260" width="340" height="420" rx="14" fill="#36145f" stroke="#ffd166" stroke-width="4"/>
+  <rect x="870" y="185" width="390" height="495" rx="14" fill="#2a104c" stroke="#00f5d4" stroke-width="4"/>
+  <rect x="1015" y="95" width="105" height="585" fill="#46187c" stroke="#ff2a85" stroke-width="4" filter="url(#glow2)"/>
+  <rect x="1290" y="250" width="260" height="430" rx="14" fill="#321159" stroke="#ff9e00" stroke-width="4"/>
+  <!-- Glowing Windows & Stripes -->
+  <g fill="#00f5d4" opacity="0.65" filter="url(#glow2)">
+    <rect x="105" y="290" width="80" height="14" rx="7"/><rect x="335" y="290" width="80" height="14" rx="7"/>
+    <rect x="905" y="275" width="85" height="14" rx="7"/><rect x="1140" y="275" width="85" height="14" rx="7"/>
+  </g>
+  <g fill="#ff4ecd" opacity="0.75">
+    <rect x="525" y="325" width="270" height="16" rx="8"/><rect x="525" y="375" width="270" height="16" rx="8"/>
+    <rect x="525" y="425" width="270" height="16" rx="8"/>
+  </g>
+  <!-- Boulevard & Reflections -->
+  <rect y="675" width="1600" height="325" fill="url(#street2)"/>
+  <line x1="0" y1="680" x2="1600" y2="680" stroke="#00f5d4" stroke-width="5" filter="url(#glow2)"/>
+  <ellipse cx="320" cy="830" rx="220" ry="38" fill="#ff2a85" opacity="0.38" filter="url(#glow2)"/>
+  <ellipse cx="1060" cy="840" rx="260" ry="42" fill="#00f5d4" opacity="0.34" filter="url(#glow2)"/>
+  <!-- Classic Pink Cruiser Silhouette -->
+  <g transform="translate(560 725)">
+    <path d="M40 70 L95 25 H360 L440 68 H495 V105 H10 V70 Z" fill="#ff2a85" stroke="#ffd166" stroke-width="3"/>
+    <circle cx="115" cy="108" r="34" fill="#120524" stroke="#00f5d4" stroke-width="5"/>
+    <circle cx="385" cy="108" r="34" fill="#120524" stroke="#00f5d4" stroke-width="5"/>
+    <circle cx="478" cy="82" r="10" fill="#fff6b3" filter="url(#glow2)"/>
+  </g>
+</svg>

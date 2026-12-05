@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="viceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a85" />
+      <stop offset="52%" stop-color="#9d4edd" />
+      <stop offset="100%" stop-color="#ff6b35" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffb703" />
+      <stop offset="100%" stop-color="#ff2a85" />
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Emblem Frame -->
+  <g filter="url(#neonGlow)">
+    <polygon points="8,6 40,6 46,24 40,42 8,42 2,24" stroke="url(#viceGrad)" stroke-width="2" fill="#0d0618" />
+    <!-- Retro Sunset Horizon Disc -->
+    <circle cx="24" cy="21" r="9" fill="url(#sunGrad)" opacity="0.9" />
+    <rect x="13" y="21" width="22" height="1.8" fill="#0d0618" />
+    <rect x="13" y="24.5" width="22" height="2" fill="#0d0618" />
+    <!-- Sharp V Monogram -->
+    <path d="M14 14L24 34L34 14" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="56" y="25" font-family="Syne, Arial Black, sans-serif" font-weight="800" font-size="18" letter-spacing="2.5" fill="#ffffff">VICEVALE</text>
+  <text x="57" y="38" font-family="JetBrains Mono, monospace" font-weight="500" font-size="8.5" letter-spacing="3.5" fill="#ff2a85">DIGITAL STUDIO</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0633"/><stop offset="55%" stop-color="#7209b7"/><stop offset="100%" stop-color="#f72585"/>
+    </linearGradient>
+    <filter id="glow7"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky7)"/>
+  <!-- Nightlife Laser Beams -->
+  <polygon points="300,610 520,0 640,0" fill="#00f5d4" opacity="0.28"/>
+  <polygon points="1300,610 1040,0 920,0" fill="#ffd166" opacity="0.28"/>
+  <polygon points="800,610 720,0 880,0" fill="#ff2a85" opacity="0.34"/>
+  <!-- Rooftop Infinity Pool -->
+  <rect y="610" width="1600" height="390" fill="#120526"/>
+  <rect x="180" y="670" width="1240" height="250" rx="34" fill="#00bbf9" fill-opacity="0.55" stroke="#00f5d4" stroke-width="6" filter="url(#glow7)"/>
+  <ellipse cx="800" cy="795" rx="440" ry="56" fill="#ff2a85" opacity="0.45" filter="url(#glow7)"/>
+  <!-- Glowing Cabana Arches -->
+  <path d="M220 610 V450 A120 120 0 0 1 460 450 V610" fill="none" stroke="#ff2a85" stroke-width="6" filter="url(#glow7)"/>
+  <path d="M1140 610 V450 A120 120 0 0 1 1380 450 V610" fill="none" stroke="#ffd166" stroke-width="6" filter="url(#glow7)"/>
+</svg>
